@@ -314,3 +314,75 @@ export const roofTileTex = () => memo('hotarubi:roof', () => {
   blot(g, r, 512, 512, 16, '82,118,68', 0.22, 65);
   return fin('hotarubi:roof', c, true, 2, 2);
 });
+
+/** Japanese festival stall horizontal signboard (e.g. たこマヨ, お好み焼, やきそば) */
+export const stallSignTex = (text: string, bg = '#f2b838', fg = '#3a1a16') => memo(`hotarubi:sign:${text}:${bg}`, () => {
+  const [c, g] = cv(512, 160);
+  g.fillStyle = bg;
+  g.fillRect(0, 0, 512, 160);
+  // subtle paper/wood warmth gradient
+  const gr = g.createLinearGradient(0, 0, 0, 160);
+  gr.addColorStop(0, 'rgba(255,255,255,0.18)');
+  gr.addColorStop(1, 'rgba(50,20,10,0.18)');
+  g.fillStyle = gr;
+  g.fillRect(0, 0, 512, 160);
+  // border
+  g.strokeStyle = fg;
+  g.lineWidth = 8;
+  g.strokeRect(10, 10, 492, 140);
+  // Japanese stall lettering
+  g.fillStyle = fg;
+  g.font = 'bold 84px "Yu Gothic", "Meiryo", "MS Gothic", sans-serif';
+  g.textAlign = 'center';
+  g.textBaseline = 'middle';
+  g.fillText(text, 256, 84);
+  return fin(`hotarubi:sign:${text}:${bg}`, c, false);
+});
+
+/** Vertical festival nobori banner with vertical Japanese lettering */
+export const noboriTex = (chars: string[], bg = '#f4ead8', fg = '#2f4a7a', stripe = '#c84236') => memo(`hotarubi:nobori:${chars.join('')}:${bg}`, () => {
+  const [c, g] = cv(192, 512);
+  g.fillStyle = bg;
+  g.fillRect(0, 0, 192, 512);
+  g.fillStyle = stripe;
+  g.fillRect(0, 0, 192, 42);
+  g.fillRect(0, 470, 192, 42);
+  g.strokeStyle = 'rgba(36,23,38,0.65)';
+  g.lineWidth = 6;
+  g.strokeRect(4, 4, 184, 504);
+  g.fillStyle = fg;
+  g.font = 'bold 74px "Yu Gothic", "Meiryo", "MS Gothic", sans-serif';
+  g.textAlign = 'center';
+  g.textBaseline = 'middle';
+  const step = 380 / Math.max(1, chars.length);
+  chars.forEach((ch, i) => {
+    g.fillText(ch, 96, 78 + step * (i + 0.5));
+  });
+  return fin(`hotarubi:nobori:${chars.join('')}:${bg}`, c, false);
+});
+
+/** Glowing lantern-wall texture for the iconic background festival yagura tower */
+export const yaguraWallTex = () => memo('hotarubi:yagura', () => {
+  const [c, g] = cv(512, 512);
+  g.fillStyle = '#2c1e24';
+  g.fillRect(0, 0, 512, 512);
+  const cols = 8, rows = 8, cw = 512 / cols, rh = 512 / rows;
+  for (let j = 0; j < rows; j++) {
+    for (let i = 0; i < cols; i++) {
+      const x = i * cw + 7, y = j * rh + 8, w = cw - 14, h = rh - 16;
+      const gr = g.createRadialGradient(x + w / 2, y + h / 2, 2, x + w / 2, y + h / 2, w * 0.7);
+      gr.addColorStop(0, '#fff2b0');
+      gr.addColorStop(0.6, '#ff9f3c');
+      gr.addColorStop(1, '#c84a24');
+      g.fillStyle = gr;
+      g.beginPath();
+      g.roundRect(x, y, w, h, 8);
+      g.fill();
+      g.strokeStyle = 'rgba(40,18,18,0.75)';
+      g.lineWidth = 2.5;
+      g.stroke();
+    }
+  }
+  return fin('hotarubi:yagura', c, true, 1, 1);
+});
+

@@ -9,6 +9,7 @@ import * as THREE from 'three';
 import {lookToon} from '../../look/look';
 import {barkTex, toriiWoodTex, mossStoneTex, mossBoulderTex, forestGroundTex, dirtPathTex, foliageTex, lanternTex, roofTileTex} from './tex';
 import type {HotarubiAtmosphere} from './moods';
+import {LivingLayer, Sway, wind} from './life';
 
 export type HotarubiMats = ReturnType<typeof useHotarubiMats>;
 
@@ -64,8 +65,8 @@ function sRng(seed: number) {
 
 /** Stylized cedar / hinoki tree with tapered trunk, flared roots, side branches, and layered foliage puffs */
 const CedarTree: React.FC<{
-  m: HotarubiMats; p: [number, number, number]; h?: number; r?: number; seed?: number; variant?: 0 | 1 | 2;
-}> = ({m, p, h = 9.5, r = 0.42, seed = 1, variant = 0}) => {
+  m: HotarubiMats; f: number; p: [number, number, number]; h?: number; r?: number; seed?: number; variant?: 0 | 1 | 2;
+}> = ({m, f, p, h = 9.5, r = 0.42, seed = 1, variant = 0}) => {
   const leafMat = variant === 0 ? m.leafMid : variant === 1 ? m.leafWarm : m.leafDeep;
   const {roots, puffs, branches} = useMemo(() => {
     const rnd = sRng(seed * 97 + 13);
@@ -118,7 +119,7 @@ const CedarTree: React.FC<{
       ))}
       {/* Layered foliage canopy puffs */}
       {puffs.map((pf, i) => (
-        <mesh key={i} position={[pf.x, pf.y, pf.z]} scale={[pf.sx, pf.sy, pf.sz]} castShadow receiveShadow material={i === 0 ? m.leafWarm : leafMat}>
+        <mesh key={i} position={[pf.x + wind(f, p[0] + pf.x, p[2] + i) * 0.09, pf.y + wind(f, p[2] + i, p[0]) * 0.04, pf.z]} scale={[pf.sx, pf.sy, pf.sz]} castShadow receiveShadow material={i === 0 ? m.leafWarm : leafMat}>
           <dodecahedronGeometry args={[1, 1]} />
         </mesh>
       ))}
@@ -127,7 +128,7 @@ const CedarTree: React.FC<{
 };
 
 /** Traditional Japanese Torii Gate with curved kasagi lintel, stone plinths, shimenawa rope & paper shide */
-const ToriiGate: React.FC<{m: HotarubiMats; p: [number, number, number]; scale?: number}> = ({m, p, scale = 1}) => (
+const ToriiGate: React.FC<{m: HotarubiMats; p: [number, number, number]; scale?: number; f: number}> = ({m, p, f, scale = 1}) => (
   <group position={p} scale={scale}>
     {/* Two slightly inward-leaning pillars (hashira) + dark stone bases (kamebara) */}
     {[-1.65, 1.65].map((x, idx) => (
@@ -169,7 +170,7 @@ const ToriiGate: React.FC<{m: HotarubiMats; p: [number, number, number]; scale?:
       <cylinderGeometry args={[0.065, 0.065, 3.15, 8]} />
     </mesh>
     {[-0.95, -0.32, 0.32, 0.95].map((x, i) => (
-      <group key={i} position={[x, 2.95, 0.16]}>
+      <group key={i} position={[x, 2.95, 0.16]} rotation={[wind(f, x * 6) * 0.3, 0, wind(f, x * 9) * 0.18]}>
         <mesh position={[0, 0, 0]} rotation={[0, 0, 0.18]} material={m.paperWhite}><boxGeometry args={[0.09, 0.14, 0.015]} /></mesh>
         <mesh position={[0.03, -0.11, 0]} rotation={[0, 0, -0.22]} material={m.paperWhite}><boxGeometry args={[0.09, 0.14, 0.015]} /></mesh>
         <mesh position={[-0.01, -0.22, 0]} rotation={[0, 0, 0.18]} material={m.paperWhite}><boxGeometry args={[0.08, 0.12, 0.015]} /></mesh>
@@ -250,8 +251,8 @@ const FernCluster: React.FC<{m: HotarubiMats; p: [number, number, number]; scale
 
 /** Hanging string of glowing Japanese festival chochin lanterns between two points */
 const LanternString: React.FC<{
-  m: HotarubiMats; a: [number, number, number]; b: [number, number, number]; count?: number; sag?: number; glowing?: boolean;
-}> = ({m, a, b, count = 5, sag = 0.55, glowing = true}) => {
+  m: HotarubiMats; f: number; a: [number, number, number]; b: [number, number, number]; count?: number; sag?: number; glowing?: boolean;
+}> = ({m, f, a, b, count = 5, sag = 0.55, glowing = true}) => {
   const items = useMemo(() => {
     const arr: {pos: [number, number, number]; segPos: [number, number, number]; segLen: number; segRot: THREE.Euler}[] = [];
     const pts: THREE.Vector3[] = [];
@@ -280,10 +281,12 @@ const LanternString: React.FC<{
           <mesh position={it.segPos} rotation={it.segRot} material={m.toriiDark}>
             <cylinderGeometry args={[0.012, 0.012, it.segLen, 5]} />
           </mesh>
-          <group position={[it.pos[0], it.pos[1] - 0.22, it.pos[2]]}>
+          <group position={[it.pos[0], it.pos[1], it.pos[2]]} rotation={[wind(f, it.pos[0], it.pos[2] + i) * 0.14, 0, wind(f, it.pos[2], it.pos[0] + i * 2) * 0.12]}>
+           <group position={[0, -0.22, 0]}>
             <mesh position={[0, 0.19, 0]} material={m.toriiDark}><cylinderGeometry args={[0.09, 0.09, 0.04, 10]} /></mesh>
             <mesh material={lMat} scale={[1, 1.25, 1]}><sphereGeometry args={[0.16, 12, 10]} /></mesh>
             <mesh position={[0, -0.19, 0]} material={m.toriiDark}><cylinderGeometry args={[0.08, 0.08, 0.04, 10]} /></mesh>
+           </group>
           </group>
         </group>
       ))}
@@ -452,7 +455,7 @@ export const SpiritForestWorld: React.FC<{
       ))}
 
       {/* Main Torii Gate */}
-      <ToriiGate m={m} p={[0, 0, 0]} scale={1.08} />
+      <ToriiGate m={m} f={f} p={[0, 0, 0]} scale={1.08} />
 
       {/* Stone Lanterns (tōrō) flanking entrance & path */}
       <StoneLantern m={m} p={[-2.15, 0, 1.65]} scale={1.0} lit={stoneLit} />
@@ -472,26 +475,26 @@ export const SpiritForestWorld: React.FC<{
         [-2.2, 0, -3.2, 1.05, 5], [2.3, 0, -4.0, 1.1, 6], [-1.95, 0, -5.7, 0.9, 7], [-1.35, 0, -6.6, 0.75, 8],
         [2.0, 0, -7.8, 1.0, 9], [1.9, 0, -10.3, 1.15, 10], [-2.5, 0, -9.2, 1.05, 11], [-2.1, 0, -13.2, 1.0, 12],
       ].map(([x, y, z, sc, sd], i) => (
-        <FernCluster key={i} m={m} p={[x, y, z]} scale={sc} seed={sd} />
+        <Sway key={i} f={f} at={[x, y, z]} amp={0.09}><FernCluster m={m} p={[0, 0, 0]} scale={sc} seed={sd} /></Sway>
       ))}
 
       {/* Foreground overhanging leafy boughs at top corners (adds 2.5D depth framing) */}
-      <group position={[-2.8, 4.4, 4.8]}>
+      <Sway f={f} at={[-2.8, 4.4, 4.8]} amp={0.06}>
         <mesh position={[0.6, 0, 0]} scale={[1.8, 0.75, 1.1]} castShadow material={m.leafDeep}><dodecahedronGeometry args={[1, 1]} /></mesh>
         <mesh position={[1.4, -0.25, -0.2]} scale={[1.2, 0.55, 0.9]} castShadow material={m.leafMid}><dodecahedronGeometry args={[1, 1]} /></mesh>
-      </group>
-      <group position={[2.9, 4.7, 4.4]}>
+      </Sway>
+      <Sway f={f} at={[2.9, 4.7, 4.4]} amp={0.06}>
         <mesh position={[-0.7, 0, 0]} scale={[1.7, 0.72, 1.0]} castShadow material={m.leafDeep}><dodecahedronGeometry args={[1, 1]} /></mesh>
         <mesh position={[-1.5, -0.2, -0.2]} scale={[1.1, 0.5, 0.85]} castShadow material={m.leafMid}><dodecahedronGeometry args={[1, 1]} /></mesh>
-      </group>
+      </Sway>
 
       {/* Festival Lantern Strings & Wooden Stalls (Zone C integration) */}
       {showFestival && (
         <>
-          <LanternString m={m} a={[-3.7, 3.6, -1.5]} b={[3.9, 3.6, -1.9]} count={5} sag={0.45} glowing={lanternLit} />
-          <LanternString m={m} a={[-3.0, 3.7, -5.8]} b={[3.4, 3.6, -6.4]} count={5} sag={0.5} glowing={lanternLit} />
-          <LanternString m={m} a={[-3.4, 3.6, -10.4]} b={[2.7, 3.7, -9.8]} count={5} sag={0.48} glowing={lanternLit} />
-          <LanternString m={m} a={[-4.0, 3.5, -14.6]} b={[4.2, 3.5, -14.8]} count={6} sag={0.55} glowing={lanternLit} />
+          <LanternString m={m} f={f} a={[-3.7, 3.6, -1.5]} b={[3.9, 3.6, -1.9]} count={5} sag={0.45} glowing={lanternLit} />
+          <LanternString m={m} f={f} a={[-3.0, 3.7, -5.8]} b={[3.4, 3.6, -6.4]} count={5} sag={0.5} glowing={lanternLit} />
+          <LanternString m={m} f={f} a={[-3.4, 3.6, -10.4]} b={[2.7, 3.7, -9.8]} count={5} sag={0.48} glowing={lanternLit} />
+          <LanternString m={m} f={f} a={[-4.0, 3.5, -14.6]} b={[4.2, 3.5, -14.8]} count={6} sag={0.55} glowing={lanternLit} />
           <FestivalStall m={m} p={[-3.3, 0, -13.0]} ry={1.38} lit={lanternLit} />
           <FestivalStall m={m} p={[3.4, 0, -14.2]} ry={-1.42} lit={lanternLit} />
         </>
@@ -502,7 +505,7 @@ export const SpiritForestWorld: React.FC<{
 
       {/* Layered Cedar Forest */}
       {trees.map((tr, i) => (
-        <CedarTree key={i} m={m} p={tr.p} h={tr.h} r={tr.r} seed={tr.seed} variant={tr.v} />
+        <CedarTree key={i} m={m} f={f} p={tr.p} h={tr.h} r={tr.r} seed={tr.seed} variant={tr.v} />
       ))}
 
       {/* Distant forested hills closing the horizon */}
@@ -515,6 +518,9 @@ export const SpiritForestWorld: React.FC<{
           <sphereGeometry args={[1, 14, 10]} />
         </mesh>
       ))}
+
+      {/* Wind, grass, leaves, mist, sky */}
+      <LivingLayer f={f} atm={atmosphere} />
 
       {/* Floating fireflies / spirit motes */}
       <Fireflies m={m} f={f} intensity={fireflyInt} />
