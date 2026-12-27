@@ -7,7 +7,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {lookToon} from '../../look/look';
-import {barkTex, toriiWoodTex, mossStoneTex, forestGroundTex, dirtPathTex, foliageTex, lanternTex, roofTileTex} from './tex';
+import {barkTex, toriiWoodTex, mossStoneTex, mossBoulderTex, forestGroundTex, dirtPathTex, foliageTex, lanternTex, roofTileTex} from './tex';
 import type {HotarubiAtmosphere} from './moods';
 
 export type HotarubiMats = ReturnType<typeof useHotarubiMats>;
@@ -18,6 +18,7 @@ export function useHotarubiMats() {
     const torii = toriiWoodTex();
     const stone = mossStoneTex('#9e9b93');
     const stoneDark = mossStoneTex('#6c6b69');
+    const boulder = mossBoulderTex('#8e8c86');
     const ground = forestGroundTex();
     const path = dirtPathTex();
     const leafMid = foliageTex('#427c44', '#7db65c');
@@ -32,6 +33,7 @@ export function useHotarubiMats() {
       toriiDark: lookToon({color: '#2e2932'}),
       stone: lookToon({map: stone}),
       stoneDark: lookToon({map: stoneDark}),
+      boulder: lookToon({map: boulder}),
       ground: lookToon({map: ground}),
       path: lookToon({map: path}),
       leafMid: lookToon({map: leafMid}),
@@ -92,18 +94,19 @@ const CedarTree: React.FC<{
       <mesh position={[0, h * 0.45, 0]} castShadow receiveShadow material={m.bark}>
         <cylinderGeometry args={[r * 0.42, r * 1.08, h * 0.9, 10]} />
       </mesh>
-      {/* Flared roots anchoring the trunk to the forest floor */}
+      {/* Flared roots curving DOWNWARD from the trunk into the forest floor */}
       {roots.map((rt, i) => (
-        <mesh
-          key={i}
-          position={[Math.cos(rt.a) * rt.len * 0.42, rt.rad * 0.55, Math.sin(rt.a) * rt.len * 0.42]}
-          rotation={[Math.sin(rt.a) * 0.9, 0, -Math.cos(rt.a) * 0.9]}
-          castShadow
-          receiveShadow
-          material={m.bark}
-        >
-          <cylinderGeometry args={[rt.rad * 0.4, rt.rad, rt.len, 7]} />
-        </mesh>
+        <group key={i} rotation={[0, rt.a, 0]}>
+          <mesh
+            position={[r * 0.78 + rt.len * 0.28, rt.rad * 0.48, 0]}
+            rotation={[0, 0, 1.08]}
+            castShadow
+            receiveShadow
+            material={m.bark}
+          >
+            <cylinderGeometry args={[rt.rad * 0.95, rt.rad * 0.32, rt.len, 7]} />
+          </mesh>
+        </group>
       ))}
       {/* Side limbs */}
       {branches.map((b, i) => (
@@ -214,9 +217,9 @@ const StoneLantern: React.FC<{m: HotarubiMats; p: [number, number, number]; scal
   </group>
 );
 
-/** Mossy boulder cluster */
+/** Mossy boulder cluster (organic granite texture, no brick lines) */
 const MossyRock: React.FC<{m: HotarubiMats; p: [number, number, number]; s?: [number, number, number]; ry?: number}> = ({m, p, s = [0.6, 0.42, 0.55], ry = 0}) => (
-  <mesh position={p} rotation={[0.12, ry, 0.08]} scale={s} castShadow receiveShadow material={m.stone}>
+  <mesh position={p} rotation={[0.12, ry, 0.08]} scale={s} castShadow receiveShadow material={m.boulder}>
     <dodecahedronGeometry args={[1, 1]} />
   </mesh>
 );
@@ -389,30 +392,32 @@ export const SpiritForestWorld: React.FC<{
   const trees = useMemo(() => {
     const r = sRng(1234);
     const list: {p: [number, number, number]; h: number; r: number; seed: number; v: 0 | 1 | 2}[] = [
-      // Foreground framing trees (strong parallax)
-      {p: [-4.4, 0, 4.6], h: 10.5, r: 0.52, seed: 1, v: 2},
-      {p: [4.6, 0, 4.2], h: 10.0, r: 0.48, seed: 2, v: 0},
-      // Midground corridor flanking Torii & forest path (including hero cedar at x=2.6, z=-9.5)
-      {p: [-3.9, 0, -1.2], h: 11.2, r: 0.52, seed: 3, v: 0},
-      {p: [4.1, 0, -1.6], h: 10.6, r: 0.50, seed: 4, v: 1},
-      {p: [-3.2, 0, -5.6], h: 12.0, r: 0.58, seed: 5, v: 2},
-      {p: [3.6, 0, -6.2], h: 11.4, r: 0.52, seed: 6, v: 0},
+      // Foreground framing trees (wide enough so Torii gate stays 100% unobstructed)
+      {p: [-5.2, 0, 5.2], h: 11.2, r: 0.54, seed: 1, v: 2},
+      {p: [5.4, 0, 4.8], h: 10.8, r: 0.52, seed: 2, v: 0},
+      {p: [-7.6, 0, 1.5], h: 11.8, r: 0.56, seed: 13, v: 1},
+      {p: [7.8, 0, 1.8], h: 11.4, r: 0.54, seed: 14, v: 2},
+      // Midground corridor flanking Torii & forest path (including hero cedar at x=2.85, z=-9.6)
+      {p: [-4.2, 0, -1.2], h: 11.4, r: 0.52, seed: 3, v: 0},
+      {p: [4.3, 0, -1.6], h: 10.8, r: 0.50, seed: 4, v: 1},
+      {p: [-3.4, 0, -5.6], h: 12.0, r: 0.58, seed: 5, v: 2},
+      {p: [3.8, 0, -6.2], h: 11.4, r: 0.52, seed: 6, v: 0},
       {p: [-3.6, 0, -10.2], h: 11.8, r: 0.54, seed: 7, v: 1},
-      {p: [2.75, 0, -9.6], h: 12.8, r: 0.66, seed: 8, v: 2}, // Hero big cedar (Gin appears from behind)
+      {p: [2.85, 0, -9.6], h: 12.8, r: 0.64, seed: 8, v: 2}, // Hero big cedar (Gin appears from behind)
       {p: [-4.2, 0, -14.5], h: 11.5, r: 0.55, seed: 9, v: 0},
       {p: [4.4, 0, -14.8], h: 11.8, r: 0.56, seed: 10, v: 2},
       {p: [-2.9, 0, -19.5], h: 12.2, r: 0.58, seed: 11, v: 1},
       {p: [3.1, 0, -19.8], h: 12.0, r: 0.56, seed: 12, v: 0},
     ];
-    // Background forest depth layers (so no empty horizon void)
-    for (let i = 0; i < 42; i++) {
-      const z = -4 - r() * 44;
-      const side = r() > 0.5 ? 1 : -1;
-      const x = z < -21 ? (r() - 0.5) * 44 : side * (5.2 + r() * 19);
+    // Background forest depth layers (full left-to-right coverage so no empty horizon edge)
+    for (let i = 0; i < 56; i++) {
+      const z = 2 - r() * 50;
+      const side = i % 2 === 0 ? 1 : -1;
+      const x = z < -21 ? (r() - 0.5) * 52 : side * (5.8 + r() * 22);
       list.push({
         p: [x, -0.1, z],
-        h: 9.5 + r() * 6.5,
-        r: 0.42 + r() * 0.34,
+        h: 9.8 + r() * 6.8,
+        r: 0.44 + r() * 0.34,
         seed: 20 + i,
         v: (i % 3) as 0 | 1 | 2,
       });

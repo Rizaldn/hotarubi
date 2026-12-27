@@ -146,6 +146,34 @@ export const mossStoneTex = (base = '#9d9a94') => memo('hotarubi:stone:' + base,
   return fin('hotarubi:stone:' + base, c, true, 1, 1);
 });
 
+/** Organic natural mossy granite boulder texture (no ashlar block seams) */
+export const mossBoulderTex = (base = '#8f8d88') => memo('hotarubi:boulder:' + base, () => {
+  const [c, g] = cv(512, 512), r = rng(355);
+  g.fillStyle = base;
+  g.fillRect(0, 0, 512, 512);
+  blot(g, r, 512, 512, 28, '108,104,98', 0.32, 110);
+  blot(g, r, 512, 512, 22, '178,174,166', 0.24, 95);
+  // subtle natural rock cracks
+  g.strokeStyle = INKS + '0.32)';
+  g.lineWidth = 2;
+  for (let k = 0; k < 8; k++) {
+    let x = r() * 512, y = r() * 512;
+    g.beginPath(); g.moveTo(x, y);
+    for (let j = 0; j < 5; j++) { x += (r() - 0.5) * 44; y += (r() - 0.5) * 44; g.lineTo(x, y); }
+    g.stroke();
+  }
+  // fine granite speckles
+  for (let i = 0; i < 2000; i++) {
+    g.fillStyle = r() > 0.5 ? `rgba(45,40,48,${0.16 * r()})` : `rgba(255,250,242,${0.14 * r()})`;
+    const s = 2 + r() * 3;
+    g.fillRect(r() * 512, r() * 512, s, s);
+  }
+  // lush moss patches on rock surface
+  blot(g, r, 512, 512, 26, '78,128,64', 0.48, 82);
+  blot(g, r, 512, 512, 14, '124,166,82', 0.32, 52);
+  return fin('hotarubi:boulder:' + base, c, true, 1, 1);
+});
+
 /** Forest floor: rich mossy grass + earthy soil + fallen leaves & pebbles */
 export const forestGroundTex = () => memo('hotarubi:ground', () => {
   const [c, g] = cv(1024, 1024), r = rng(404);
