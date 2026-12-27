@@ -8,10 +8,18 @@ export const INTERIOR = {shots: [] as string[], centre: [0, 0] as [number, numbe
   lamp: [0, 2.3, 0] as [number, number, number], lampPt: [0, 2.25, 0] as [number, number, number], cool: [0, 2.2, 0] as [number, number, number], warm: [0, 2.7, 0] as [number, number, number]};
 export const MOOD = (_f: number) => 0;
 
+// warm light spilling from the stalls (the engine allows up to 4 point lights per mood)
+const stallLit = (at: string): MoodKey => {
+  const k = hotarubiMoodKey(at, 'festival');
+  const practicals = ([[-2.9, -2.5], [2.9, -3.2], [-2.9, -13.6], [2.9, -14.8]] as const).map(([x, z]) => (
+    {p: [x, 2.1, z] as [number, number, number], col: '#ffae5a', i: 7, flicker: 0.25, bulb: 0.02, dist: 10}));
+  return {...k, scene: {...k.scene!, practicals}};
+};
+
 export const MOODS: MoodKey[] = [
-  hotarubiMoodKey('fest_wide', 'festival'),
-  hotarubiMoodKey('fest_medium', 'festival'),
-  hotarubiMoodKey('fest_closeup', 'festival'),
+  stallLit('fest_wide'),
+  stallLit('fest_medium'),
+  stallLit('fest_closeup'),
   hotarubiMoodKey('meadow_wide', 'day'),
   hotarubiMoodKey('meadow_medium', 'golden'),
   hotarubiMoodKey('meadow_closeup', 'night-gloomy'),

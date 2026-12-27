@@ -8,7 +8,8 @@ import * as THREE from 'three';
 import {lookToon} from '../../look/look';
 import {type HotarubiMats} from './world';
 import {type HotarubiAtmosphere} from './moods';
-import {wind, Sway} from './life';
+import {wind, Sway, Sky, Mist} from './life';
+import {MeadowDetails} from './detail';
 
 function sRng(seed: number) {
   let s = seed >>> 0;
@@ -141,8 +142,7 @@ export const ForestMeadowWorld: React.FC<{
   f: number;
   atmosphere?: HotarubiAtmosphere;
 }> = ({m, f, atmosphere = 'day'}) => {
-  const isNight = atmosphere === 'night-gloomy' || atmosphere === 'festival';
-
+  
   // Wildflower clusters scattered around the meadow
   const flowers = useMemo(() => {
     const r = sRng(616);
@@ -245,13 +245,9 @@ export const ForestMeadowWorld: React.FC<{
         </mesh>
       ))}
 
-      {/* Moon at night */}
-      {isNight && (
-        <mesh position={[-5, 18, -48]}>
-          <circleGeometry args={[2.3, 32]} />
-          <meshBasicMaterial color="#fff6dc" fog={false} />
-        </mesh>
-      )}
+      <Sky f={f} atm={atmosphere} />
+      <group position={[0, 0, -9]}><Mist f={f} atm={atmosphere} /></group>
+      <MeadowDetails f={f} atm={atmosphere} />
 
       {/* Drifting leaves */}
       {leaves.items.map((l, i) => {

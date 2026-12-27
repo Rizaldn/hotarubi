@@ -10,6 +10,7 @@ import {type HotarubiMats} from './world';
 import {type HotarubiAtmosphere} from './moods';
 import {stallSignTex, noboriTex, yaguraWallTex} from './tex';
 import {wind, Sway} from './life';
+import {FestivalDetails} from './detail';
 
 function sRng(seed: number) {
   let s = seed >>> 0;
@@ -302,6 +303,8 @@ export const SpiritFestivalWorld: React.FC<{
           </mesh>
         </React.Fragment>
       ))}
+
+      <FestivalDetails m={m} f={f} atm={atmosphere} />
 
       {/* Flanking dark cedar forest backdrop */}
       {bgTrees.map((tr, i) => (

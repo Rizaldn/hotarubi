@@ -25,7 +25,7 @@ export const Sway: React.FC<{f: number; at: [number, number, number]; amp?: numb
   );
 };
 
-const softTex = (puffs: [number, number, number][]) => {
+export const softTex = (puffs: [number, number, number][]) => {
   const c = document.createElement('canvas');
   c.width = c.height = 256;
   const g = c.getContext('2d')!;
@@ -43,7 +43,7 @@ const softTex = (puffs: [number, number, number][]) => {
 };
 
 /** One tuft = 7 tapered, bent blades. */
-const tuftGeometry = () => {
+export const tuftGeometry = () => {
   const r = rng(5);
   const pos: number[] = [];
   for (let i = 0; i < 7; i++) {
@@ -149,7 +149,7 @@ const FallingLeaves: React.FC<{f: number}> = ({f}) => {
 };
 
 const MIST = {day: {c: '#e8f4ee', o: 0.09}, golden: {c: '#ffe0b0', o: 0.1}, 'night-gloomy': {c: '#8fa8d8', o: 0.24}, festival: {c: '#a99ad0', o: 0.15}};
-const Mist: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f, atm}) => {
+export const Mist: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f, atm}) => {
   const tex = useMemo(() => softTex([[70, 140, 68], [128, 122, 80], [190, 142, 64]]), []);
   const banks = useMemo(() => {
     const r = rng(63);
@@ -167,7 +167,7 @@ const Mist: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f, atm}) => {
   );
 };
 
-const Sky: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f, atm}) => {
+export const Sky: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f, atm}) => {
   const cloud = useMemo(() => softTex([[60, 150, 52], [105, 118, 68], [160, 128, 62], [200, 154, 46]]), []);
   const halo = useMemo(() => softTex([[128, 128, 128]]), []);
   const night = atm === 'night-gloomy' || atm === 'festival';
