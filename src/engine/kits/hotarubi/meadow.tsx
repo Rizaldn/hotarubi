@@ -6,6 +6,7 @@
 import React, {useLayoutEffect, useMemo, useRef} from 'react';
 import * as THREE from 'three';
 import {lookToon} from '../../look/look';
+import {LAYER_FX} from '../../look/post';
 import {type HotarubiMats} from './world';
 import {type HotarubiAtmosphere} from './moods';
 import {wind, Sway, Sky, Mist} from './life';
@@ -56,6 +57,7 @@ const MeadowGrass: React.FC<{f: number}> = ({f}) => {
 
   useLayoutEffect(() => {
     const mesh = ref.current!;
+    mesh.layers.set(LAYER_FX); // skip 1px ink outline on thin meadow grass blades to prevent shimmer during camera motion
     const o = new THREE.Object3D();
     tufts.forEach((t, i) => {
       const w = wind(f, t.x * 1.8, t.z * 1.8);

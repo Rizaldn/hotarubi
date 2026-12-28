@@ -3,6 +3,7 @@
 import React, {useLayoutEffect, useMemo, useRef} from 'react';
 import * as THREE from 'three';
 import {lookToon} from '../../look/look';
+import {LAYER_FX} from '../../look/post';
 import type {HotarubiAtmosphere} from './moods';
 
 const rng = (seed: number) => {
@@ -84,6 +85,7 @@ const Grass: React.FC<{f: number}> = ({f}) => {
   }, []);
   useLayoutEffect(() => {
     const m = ref.current!;
+    m.layers.set(LAYER_FX); // skip 1px ink outline on thin sub-pixel grass blades to prevent shimmer during camera motion
     const o = new THREE.Object3D();
     tufts.forEach((t, i) => {
       const w = wind(f, t.x * 2, t.z * 2);

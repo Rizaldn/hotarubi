@@ -117,9 +117,9 @@ const CedarTree: React.FC<{
           </mesh>
         </group>
       ))}
-      {/* Layered foliage canopy puffs */}
+      {/* Layered foliage canopy puffs (gentle wind sway so cast shadows stay calm) */}
       {puffs.map((pf, i) => (
-        <mesh key={i} position={[pf.x + wind(f, p[0] + pf.x, p[2] + i) * 0.09, pf.y + wind(f, p[2] + i, p[0]) * 0.04, pf.z]} scale={[pf.sx, pf.sy, pf.sz]} castShadow receiveShadow material={i === 0 ? m.leafWarm : leafMat}>
+        <mesh key={i} position={[pf.x + wind(f, p[0] + pf.x, p[2] + i) * 0.04, pf.y + wind(f, p[2] + i, p[0]) * 0.02, pf.z]} scale={[pf.sx, pf.sy, pf.sz]} castShadow receiveShadow material={i === 0 ? m.leafWarm : leafMat}>
           <dodecahedronGeometry args={[1, 1]} />
         </mesh>
       ))}

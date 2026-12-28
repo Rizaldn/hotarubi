@@ -2,6 +2,7 @@
 import React, {useLayoutEffect, useMemo, useRef} from 'react';
 import * as THREE from 'three';
 import {lookToon} from '../../look/look';
+import {LAYER_FX} from '../../look/post';
 import {type HotarubiMats} from './world';
 import {type HotarubiAtmosphere} from './moods';
 import {wind, softTex, tuftGeometry, Mist, Sky} from './life';
@@ -21,7 +22,7 @@ const Glow: React.FC<{tex: THREE.Texture; p: [number, number, number]; s: number
 type Inst = {p: [number, number, number]; r: [number, number, number]; s: [number, number, number]; c: string; ph?: number};
 
 /** Many small copies of one shape; optionally flutters with the wind. */
-const Scatter: React.FC<{items: Inst[]; geo: THREE.BufferGeometry; f?: number; amp?: number; basic?: boolean}> = ({items, geo, f = 0, amp = 0, basic}) => {
+const Scatter: React.FC<{items: Inst[]; geo: THREE.BufferGeometry; f?: number; amp?: number; basic?: boolean; noInk?: boolean}> = ({items, geo, f = 0, amp = 0, basic, noInk}) => {
   const ref = useRef<THREE.InstancedMesh>(null);
   const mat = useMemo(
     () => (basic ? new THREE.MeshBasicMaterial({color: '#ffffff', side: THREE.DoubleSide}) : lookToon({color: '#ffffff', side: THREE.DoubleSide})),
@@ -29,6 +30,7 @@ const Scatter: React.FC<{items: Inst[]; geo: THREE.BufferGeometry; f?: number; a
   );
   useLayoutEffect(() => {
     const m = ref.current!;
+    if (noInk) m.layers.set(LAYER_FX);
     const o = new THREE.Object3D();
     const col = new THREE.Color();
     items.forEach((it, i) => {
@@ -92,9 +94,9 @@ export const FestivalDetails: React.FC<{m: HotarubiMats; f: number; atm: Hotarub
 
   return (
     <group>
-      <Scatter items={confetti} geo={disc} />
+      <Scatter items={confetti} geo={disc} noInk />
       <Scatter items={goods} geo={ball} />
-      <Scatter items={edge} geo={blade} f={f} amp={0.14} />
+      <Scatter items={edge} geo={blade} f={f} amp={0.14} noInk />
       <Scatter items={flags} geo={tri} f={f} amp={0.22} basic={lit} />
 
       {/* Stall fronts: noren flaps, side barrels, bench, warm spill and food steam */}
@@ -216,9 +218,9 @@ export const MeadowDetails: React.FC<{f: number; atm: HotarubiAtmosphere}> = ({f
     <group>
       <Scatter items={fringe} geo={leafGeo} f={f} amp={0.12} />
       <Scatter items={vines} geo={ball} f={f} amp={0.09} />
-      <Scatter items={stems} geo={stem} f={f} amp={0.05} />
+      <Scatter items={stems} geo={stem} f={f} amp={0.05} noInk />
       <Scatter items={heads} geo={ball} f={f} amp={0.05} />
-      <Scatter items={short} geo={blade} f={f} amp={0.16} />
+      <Scatter items={short} geo={blade} f={f} amp={0.16} noInk />
 
       {/* Slanted sun / moon shafts through the canopy */}
       {[-4.2, -2.3, 2.9, 4.8].map((x, i) => (
