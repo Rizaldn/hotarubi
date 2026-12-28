@@ -1,0 +1,222 @@
+{
+  "episode": "ep2",
+  "duration": 166.619,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "sc01",
+      "speaker": "narator",
+      "start": 0.25,
+      "end": 13.65,
+      "dur": 13.4,
+      "text": "Setelah bertahun-tahun menahan diri untuk tidak menyentuh orang yang dicintainya, Hotaru akhirnya bisa memeluk Gin. Namun, ia hanya punya beberapa detik sebelum Gin menghilang selamanya."
+    },
+    {
+      "id": 2,
+      "scene": "sc02",
+      "speaker": "narator",
+      "start": 14.3,
+      "end": 25.93,
+      "dur": 11.63,
+      "text": "Malam itu, Hotaru mengenakan yukata dan pergi bersama Gin menuju festival para roh. Di bawah cahaya lentera, mereka menikmati malam yang terasa seperti kencan pertama mereka."
+    },
+    {
+      "id": 3,
+      "scene": "sc02",
+      "speaker": "hotaru_remaja",
+      "start": 26.28,
+      "end": 29.68,
+      "dur": 3.4,
+      "text": "Aku senang sekali bisa datang ke sini sama kamu."
+    },
+    {
+      "id": 4,
+      "scene": "sc02",
+      "speaker": "gin_yukata",
+      "start": 29.93,
+      "end": 33.58,
+      "dur": 3.65,
+      "text": "Aku juga. Ayo, masih banyak yang belum kita lihat."
+    },
+    {
+      "id": 5,
+      "scene": "sc02",
+      "speaker": "narator",
+      "start": 33.98,
+      "end": 39.83,
+      "dur": 5.85,
+      "text": "Hotaru merasa sangat bahagia. Ia bahkan berharap malam itu tak akan pernah berakhir."
+    },
+    {
+      "id": 6,
+      "scene": "sc03",
+      "speaker": "narator",
+      "start": 40.38,
+      "end": 57.08,
+      "dur": 16.7,
+      "text": "Namun, saat mereka berjalan, seorang anak kecil tiba-tiba tersandung. Tanpa berpikir panjang, Gin mengulurkan tangannya untuk menolong anak itu. Ia mengira anak tersebut salah satu roh penghuni hutan. Tetapi ia salah. Anak itu adalah manusia."
+    },
+    {
+      "id": 7,
+      "scene": "sc03",
+      "speaker": "gin_yukata",
+      "start": 57.33,
+      "end": 58.2,
+      "dur": 0.87,
+      "text": "Hati-hati!"
+    },
+    {
+      "id": 8,
+      "scene": "sc03",
+      "speaker": "narator",
+      "start": 58.6,
+      "end": 65.9,
+      "dur": 7.3,
+      "text": "Untuk pertama kalinya, Gin menyentuh manusia. Seketika, tubuhnya mulai memancarkan cahaya."
+    },
+    {
+      "id": 9,
+      "scene": "sc03",
+      "speaker": "hotaru_remaja",
+      "start": 66.25,
+      "end": 67.23,
+      "dur": 0.98,
+      "text": "Gin...?"
+    },
+    {
+      "id": 10,
+      "scene": "sc04",
+      "speaker": "narator",
+      "start": 67.78,
+      "end": 79.25,
+      "dur": 11.47,
+      "text": "Hotaru terdiam. Ia tahu apa yang sedang terjadi. Sihir yang selama ini mempertahankan kehidupan Gin mulai menghilang. Tubuh Gin perlahan berubah menjadi butiran cahaya."
+    },
+    {
+      "id": 11,
+      "scene": "sc04",
+      "speaker": "hotaru_remaja",
+      "start": 79.6,
+      "end": 82.32,
+      "dur": 2.72,
+      "text": "Tidak... Gin, jangan pergi."
+    },
+    {
+      "id": 12,
+      "scene": "sc04",
+      "speaker": "gin_yukata",
+      "start": 82.62,
+      "end": 84.38,
+      "dur": 1.76,
+      "text": "Hotaru, dengarkan aku."
+    },
+    {
+      "id": 13,
+      "scene": "sc04",
+      "speaker": "narator",
+      "start": 84.83,
+      "end": 93.13,
+      "dur": 8.3,
+      "text": "Tak ada yang bisa menghentikannya. Tak ada cara untuk menyelamatkannya. Dan waktu yang mereka miliki hanya tinggal beberapa detik."
+    },
+    {
+      "id": 14,
+      "scene": "sc05",
+      "speaker": "narator",
+      "start": 93.78,
+      "end": 106.48,
+      "dur": 12.7,
+      "text": "Namun, di tengah semua itu, Gin justru tersenyum. Ia membuka kedua tangannya untuk Hotaru. Kini, tak ada lagi alasan untuk menjaga jarak. Tak ada lagi larangan untuk bersentuhan."
+    },
+    {
+      "id": 15,
+      "scene": "sc05",
+      "speaker": "gin_yukata",
+      "start": 106.88,
+      "end": 108.34,
+      "dur": 1.46,
+      "text": "Kemarilah, Hotaru."
+    },
+    {
+      "id": 16,
+      "scene": "sc05",
+      "speaker": "hotaru_remaja",
+      "start": 108.59,
+      "end": 109.92,
+      "dur": 1.33,
+      "text": "Gin!"
+    },
+    {
+      "id": 17,
+      "scene": "sc05",
+      "speaker": "narator",
+      "start": 110.27,
+      "end": 116.92,
+      "dur": 6.65,
+      "text": "Hotaru berlari dan memeluknya sekuat tenaga. Pelukan yang selama bertahun-tahun hanya bisa ia bayangkan."
+    },
+    {
+      "id": 18,
+      "scene": "sc05",
+      "speaker": "gin_yukata",
+      "start": 117.27,
+      "end": 120.04,
+      "dur": 2.77,
+      "text": "Akhirnya... aku bisa memelukmu."
+    },
+    {
+      "id": 19,
+      "scene": "sc05",
+      "speaker": "narator",
+      "start": 120.49,
+      "end": 124.99,
+      "dur": 4.5,
+      "text": "Untuk pertama kalinya, mereka merasakan kehangatan satu sama lain."
+    },
+    {
+      "id": 20,
+      "scene": "sc06",
+      "speaker": "narator",
+      "start": 125.69,
+      "end": 134.63,
+      "dur": 8.94,
+      "text": "Namun, pelukan itu tak berlangsung lama. Tubuh Gin perlahan menghilang menjadi cahaya, meninggalkan Hotaru sendirian di tengah hutan."
+    },
+    {
+      "id": 21,
+      "scene": "sc06",
+      "speaker": "hotaru_remaja",
+      "start": 135.08,
+      "end": 137.33,
+      "dur": 2.25,
+      "text": "Gin... terima kasih."
+    },
+    {
+      "id": 22,
+      "scene": "sc06",
+      "speaker": "narator",
+      "start": 137.83,
+      "end": 147.67,
+      "dur": 9.84,
+      "text": "Tak ada lagi tangan yang bisa ia genggam. Tak ada lagi musim panas yang bisa mereka habiskan bersama. Dan tak ada lagi janji untuk bertemu tahun depan."
+    },
+    {
+      "id": 23,
+      "scene": "sc07",
+      "speaker": "narator",
+      "start": 148.37,
+      "end": 163.01,
+      "dur": 14.64,
+      "text": "Terkadang, cinta tidak harus berakhir dengan memiliki. Gin dan Hotaru menghabiskan bertahun-tahun untuk menghindari sebuah sentuhan. Dan pada akhirnya, satu-satunya pelukan mereka justru menjadi sebuah perpisahan."
+    },
+    {
+      "id": 24,
+      "scene": "sc07",
+      "speaker": "hotaru_remaja",
+      "start": 163.56,
+      "end": 165.119,
+      "dur": 1.559,
+      "text": "Selamat tinggal, Gin."
+    }
+  ]
+}

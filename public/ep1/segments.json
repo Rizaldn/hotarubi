@@ -1,0 +1,249 @@
+{
+  "episode": "ep1",
+  "duration": 212.07,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "sc01",
+      "speaker": "narator",
+      "start": 0.25,
+      "end": 13.93,
+      "dur": 13.68,
+      "text": "Bayangkan kamu mencintai seseorang yang sudah menemanimu sejak kecil. Tapi ada satu aturan yang tak boleh kamu langgar. Sekali saja kamu menyentuhnya, dia akan menghilang selamanya."
+    },
+    {
+      "id": 2,
+      "scene": "sc02",
+      "speaker": "narator",
+      "start": 14.58,
+      "end": 33.08,
+      "dur": 18.5,
+      "text": "Semua bermula ketika seorang gadis kecil bernama Hotaru menghabiskan liburan musim panas di rumah kakeknya. Suatu hari, ia memasuki hutan yang dipercaya sebagai tempat tinggal para roh. Namun, karena terlalu jauh berjalan, Hotaru tersesat dan tak tahu cara pulang."
+    },
+    {
+      "id": 3,
+      "scene": "sc02",
+      "speaker": "hotaru",
+      "start": 33.43,
+      "end": 36.63,
+      "dur": 3.2,
+      "text": "Kakek? Ada orang di sini?"
+    },
+    {
+      "id": 4,
+      "scene": "sc02",
+      "speaker": "narator",
+      "start": 37.03,
+      "end": 44.43,
+      "dur": 7.4,
+      "text": "Di tengah ketakutannya, muncul seorang pemuda misterius bertopeng rubah putih. Namanya Gin."
+    },
+    {
+      "id": 5,
+      "scene": "sc03",
+      "speaker": "hotaru",
+      "start": 44.98,
+      "end": 48.48,
+      "dur": 3.5,
+      "text": "Akhirnya ada orang! Tolong aku!"
+    },
+    {
+      "id": 6,
+      "scene": "sc03",
+      "speaker": "gin",
+      "start": 48.73,
+      "end": 51.78,
+      "dur": 3.05,
+      "text": "Hei, berhenti! Jangan sentuh aku."
+    },
+    {
+      "id": 7,
+      "scene": "sc03",
+      "speaker": "hotaru",
+      "start": 52.08,
+      "end": 55.23,
+      "dur": 3.15,
+      "text": "Kenapa? Aku cuma mau minta tolong."
+    },
+    {
+      "id": 8,
+      "scene": "sc03",
+      "speaker": "gin",
+      "start": 55.53,
+      "end": 61.16,
+      "dur": 5.63,
+      "text": "Aku tidak boleh disentuh manusia. Kalau itu terjadi, aku akan menghilang."
+    },
+    {
+      "id": 9,
+      "scene": "sc03",
+      "speaker": "narator",
+      "start": 61.61,
+      "end": 78.54,
+      "dur": 16.93,
+      "text": "Hotaru mengira Gin adalah roh penghuni hutan. Namun, kenyataannya lebih aneh. Gin adalah manusia yang sejak bayi ditinggalkan di hutan. Ia tetap hidup berkat sihir para roh, tetapi sihir itu akan lenyap jika ia disentuh manusia."
+    },
+    {
+      "id": 10,
+      "scene": "sc04",
+      "speaker": "narator",
+      "start": 79.14,
+      "end": 88.44,
+      "dur": 9.3,
+      "text": "Sejak hari itu, Hotaru selalu kembali ke hutan untuk menemui Gin. Mereka menjelajahi hutan, bermain, dan tertawa bersama."
+    },
+    {
+      "id": 11,
+      "scene": "sc04",
+      "speaker": "hotaru",
+      "start": 88.79,
+      "end": 91.59,
+      "dur": 2.8,
+      "text": "Gin! Besok aku datang lagi, ya!"
+    },
+    {
+      "id": 12,
+      "scene": "sc04",
+      "speaker": "gin",
+      "start": 91.84,
+      "end": 94.87,
+      "dur": 3.03,
+      "text": "Kalau kamu tidak tersesat lagi."
+    },
+    {
+      "id": 13,
+      "scene": "sc04",
+      "speaker": "hotaru",
+      "start": 95.12,
+      "end": 97.72,
+      "dur": 2.6,
+      "text": "Ih, aku sudah hafal jalannya!"
+    },
+    {
+      "id": 14,
+      "scene": "sc04",
+      "speaker": "narator",
+      "start": 98.12,
+      "end": 106.01,
+      "dur": 7.89,
+      "text": "Meski tak bisa bersentuhan, Hotaru bahagia berada di dekatnya. Namun, liburan musim panas akhirnya berakhir."
+    },
+    {
+      "id": 15,
+      "scene": "sc04",
+      "speaker": "hotaru",
+      "start": 106.36,
+      "end": 109.89,
+      "dur": 3.53,
+      "text": "Aku pasti kembali tahun depan. Tunggu aku, ya."
+    },
+    {
+      "id": 16,
+      "scene": "sc04",
+      "speaker": "gin",
+      "start": 110.19,
+      "end": 112.39,
+      "dur": 2.2,
+      "text": "Iya. Aku tunggu."
+    },
+    {
+      "id": 17,
+      "scene": "sc05",
+      "speaker": "narator",
+      "start": 113.04,
+      "end": 136.51,
+      "dur": 23.47,
+      "text": "Tahun demi tahun berlalu. Hotaru tumbuh menjadi remaja, sementara Gin tetap terlihat sama. Setiap musim panas, mereka selalu bertemu. Tanpa disadari, perasaan Hotaru mulai berubah. Ia tak lagi menganggap Gin sekadar teman bermain. Ia mulai merindukannya, memikirkannya, dan ingin berada di sisinya lebih lama."
+    },
+    {
+      "id": 18,
+      "scene": "sc05",
+      "speaker": "hotaru_seragam",
+      "start": 136.86,
+      "end": 142.26,
+      "dur": 5.4,
+      "text": "Aneh, ya. Setiap mau pulang, aku sudah ingin bertemu kamu lagi."
+    },
+    {
+      "id": 19,
+      "scene": "sc05",
+      "speaker": "gin",
+      "start": 142.56,
+      "end": 146.71,
+      "dur": 4.15,
+      "text": "Kalau begitu, datanglah lagi. Aku selalu di sini."
+    },
+    {
+      "id": 20,
+      "scene": "sc05",
+      "speaker": "narator",
+      "start": 147.16,
+      "end": 157.03,
+      "dur": 9.87,
+      "text": "Namun, semakin besar perasaannya, semakin menyakitkan kenyataan yang harus ia terima. Mereka tak pernah bisa bersentuhan."
+    },
+    {
+      "id": 21,
+      "scene": "sc06",
+      "speaker": "narator",
+      "start": 157.63,
+      "end": 167.28,
+      "dur": 9.65,
+      "text": "Untuk menghindari sentuhan, mereka menggunakan seutas kain ketika berjalan bersama. Sederhana bagi orang lain, tetapi sangat berarti bagi mereka."
+    },
+    {
+      "id": 22,
+      "scene": "sc06",
+      "speaker": "hotaru_seragam",
+      "start": 167.63,
+      "end": 170.98,
+      "dur": 3.35,
+      "text": "Andai saja aku bisa menggenggam tanganmu."
+    },
+    {
+      "id": 23,
+      "scene": "sc06",
+      "speaker": "gin",
+      "start": 171.28,
+      "end": 173.55,
+      "dur": 2.27,
+      "text": "Kita masih bisa berjalan bersama, kan?"
+    },
+    {
+      "id": 24,
+      "scene": "sc06",
+      "speaker": "narator",
+      "start": 173.95,
+      "end": 183.32,
+      "dur": 9.37,
+      "text": "Hotaru ingin memeluknya seperti pasangan pada umumnya. Namun, satu sentuhan saja bisa merenggut Gin dari hidupnya selamanya."
+    },
+    {
+      "id": 25,
+      "scene": "sc07",
+      "speaker": "narator",
+      "start": 183.97,
+      "end": 205.12,
+      "dur": 21.15,
+      "text": "Hingga suatu malam, Gin mengajak Hotaru menghadiri festival para roh. Mereka tertawa, berjalan bersama, dan untuk sesaat melupakan batasan di antara mereka. Namun, sebuah kejadian kecil akan mengubah segalanya. Tanpa mereka sadari, malam itu adalah malam terakhir mereka bersama."
+    },
+    {
+      "id": 26,
+      "scene": "sc07",
+      "speaker": "hotaru_remaja",
+      "start": 205.52,
+      "end": 207.99,
+      "dur": 2.47,
+      "text": "Malam ini indah banget, Gin."
+    },
+    {
+      "id": 27,
+      "scene": "sc07",
+      "speaker": "gin_yukata",
+      "start": 208.29,
+      "end": 211.07,
+      "dur": 2.78,
+      "text": "Iya. Aku senang kamu datang."
+    }
+  ]
+}

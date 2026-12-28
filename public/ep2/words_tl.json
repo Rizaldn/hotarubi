@@ -1,0 +1,2207 @@
+[
+  {
+    "w": "Setelah",
+    "s": 0.29,
+    "e": 0.848,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "bertahun-tahun",
+    "s": 0.848,
+    "e": 1.885,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "menahan",
+    "s": 1.885,
+    "e": 2.444,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "diri",
+    "s": 2.444,
+    "e": 2.763,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "untuk",
+    "s": 2.763,
+    "e": 3.161,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "tidak",
+    "s": 3.161,
+    "e": 3.56,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "menyentuh",
+    "s": 3.56,
+    "e": 4.278,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "orang",
+    "s": 4.278,
+    "e": 4.677,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "yang",
+    "s": 4.677,
+    "e": 4.996,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "dicintainya,",
+    "s": 4.996,
+    "e": 6.073,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "Hotaru",
+    "s": 6.073,
+    "e": 6.551,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "akhirnya",
+    "s": 6.551,
+    "e": 7.189,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "bisa",
+    "s": 7.189,
+    "e": 7.508,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "memeluk",
+    "s": 7.508,
+    "e": 8.067,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "Gin.",
+    "s": 8.067,
+    "e": 8.505,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "Namun,",
+    "s": 8.505,
+    "e": 9.104,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "ia",
+    "s": 9.104,
+    "e": 9.263,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "hanya",
+    "s": 9.263,
+    "e": 9.662,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "punya",
+    "s": 9.662,
+    "e": 10.061,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "beberapa",
+    "s": 10.061,
+    "e": 10.699,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "detik",
+    "s": 10.699,
+    "e": 11.098,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "sebelum",
+    "s": 11.098,
+    "e": 11.656,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "Gin",
+    "s": 11.656,
+    "e": 11.895,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "menghilang",
+    "s": 11.895,
+    "e": 12.693,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "selamanya.",
+    "s": 12.693,
+    "e": 13.61,
+    "spk": "narator",
+    "sc": "sc01"
+  },
+  {
+    "w": "Malam",
+    "s": 14.34,
+    "e": 14.713,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "itu,",
+    "s": 14.713,
+    "e": 15.122,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Hotaru",
+    "s": 15.122,
+    "e": 15.57,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "mengenakan",
+    "s": 15.57,
+    "e": 16.315,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "yukata",
+    "s": 16.315,
+    "e": 16.762,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "dan",
+    "s": 16.762,
+    "e": 16.985,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "pergi",
+    "s": 16.985,
+    "e": 17.358,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "bersama",
+    "s": 17.358,
+    "e": 17.88,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Gin",
+    "s": 17.88,
+    "e": 18.103,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "menuju",
+    "s": 18.103,
+    "e": 18.55,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "festival",
+    "s": 18.55,
+    "e": 19.146,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "para",
+    "s": 19.146,
+    "e": 19.444,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "roh.",
+    "s": 19.444,
+    "e": 19.854,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Di",
+    "s": 19.854,
+    "e": 20.003,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "bawah",
+    "s": 20.003,
+    "e": 20.376,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "cahaya",
+    "s": 20.376,
+    "e": 20.823,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "lentera,",
+    "s": 20.823,
+    "e": 21.531,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "mereka",
+    "s": 21.531,
+    "e": 21.978,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "menikmati",
+    "s": 21.978,
+    "e": 22.649,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "malam",
+    "s": 22.649,
+    "e": 23.021,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "yang",
+    "s": 23.021,
+    "e": 23.319,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "terasa",
+    "s": 23.319,
+    "e": 23.766,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "seperti",
+    "s": 23.766,
+    "e": 24.288,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "kencan",
+    "s": 24.288,
+    "e": 24.735,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "pertama",
+    "s": 24.735,
+    "e": 25.257,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "mereka.",
+    "s": 25.257,
+    "e": 25.89,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Aku",
+    "s": 26.32,
+    "e": 26.56,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "senang",
+    "s": 26.56,
+    "e": 27.04,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "sekali",
+    "s": 27.04,
+    "e": 27.52,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "bisa",
+    "s": 27.52,
+    "e": 27.84,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "datang",
+    "s": 27.84,
+    "e": 28.32,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "ke",
+    "s": 28.32,
+    "e": 28.48,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "sini",
+    "s": 28.48,
+    "e": 28.8,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "sama",
+    "s": 28.8,
+    "e": 29.12,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "kamu.",
+    "s": 29.12,
+    "e": 29.64,
+    "spk": "hotaru_remaja",
+    "sc": "sc02"
+  },
+  {
+    "w": "Aku",
+    "s": 29.97,
+    "e": 30.2,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "juga.",
+    "s": 30.2,
+    "e": 30.699,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "Ayo,",
+    "s": 30.699,
+    "e": 31.122,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "masih",
+    "s": 31.122,
+    "e": 31.505,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "banyak",
+    "s": 31.505,
+    "e": 31.966,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "yang",
+    "s": 31.966,
+    "e": 32.273,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "belum",
+    "s": 32.273,
+    "e": 32.657,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "kita",
+    "s": 32.657,
+    "e": 32.964,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "lihat.",
+    "s": 32.964,
+    "e": 33.54,
+    "spk": "gin_yukata",
+    "sc": "sc02"
+  },
+  {
+    "w": "Hotaru",
+    "s": 34.02,
+    "e": 34.482,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "merasa",
+    "s": 34.482,
+    "e": 34.943,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "sangat",
+    "s": 34.943,
+    "e": 35.405,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "bahagia.",
+    "s": 35.405,
+    "e": 36.136,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Ia",
+    "s": 36.136,
+    "e": 36.29,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "bahkan",
+    "s": 36.29,
+    "e": 36.751,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "berharap",
+    "s": 36.751,
+    "e": 37.367,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "malam",
+    "s": 37.367,
+    "e": 37.751,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "itu",
+    "s": 37.751,
+    "e": 37.982,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "tak",
+    "s": 37.982,
+    "e": 38.213,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "akan",
+    "s": 38.213,
+    "e": 38.521,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "pernah",
+    "s": 38.521,
+    "e": 38.982,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "berakhir.",
+    "s": 38.982,
+    "e": 39.79,
+    "spk": "narator",
+    "sc": "sc02"
+  },
+  {
+    "w": "Namun,",
+    "s": 40.42,
+    "e": 40.989,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "saat",
+    "s": 40.989,
+    "e": 41.293,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "mereka",
+    "s": 41.293,
+    "e": 41.748,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "berjalan,",
+    "s": 41.748,
+    "e": 42.545,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "seorang",
+    "s": 42.545,
+    "e": 43.076,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "anak",
+    "s": 43.076,
+    "e": 43.38,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "kecil",
+    "s": 43.38,
+    "e": 43.759,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "tiba-tiba",
+    "s": 43.759,
+    "e": 44.366,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "tersandung.",
+    "s": 44.366,
+    "e": 45.315,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Tanpa",
+    "s": 45.315,
+    "e": 45.694,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "berpikir",
+    "s": 45.694,
+    "e": 46.302,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "panjang,",
+    "s": 46.302,
+    "e": 47.022,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Gin",
+    "s": 47.022,
+    "e": 47.25,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "mengulurkan",
+    "s": 47.25,
+    "e": 48.085,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "tangannya",
+    "s": 48.085,
+    "e": 48.768,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "untuk",
+    "s": 48.768,
+    "e": 49.147,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "menolong",
+    "s": 49.147,
+    "e": 49.755,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "anak",
+    "s": 49.755,
+    "e": 50.058,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "itu.",
+    "s": 50.058,
+    "e": 50.475,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Ia",
+    "s": 50.475,
+    "e": 50.627,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "mengira",
+    "s": 50.627,
+    "e": 51.158,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "anak",
+    "s": 51.158,
+    "e": 51.462,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "tersebut",
+    "s": 51.462,
+    "e": 52.069,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "salah",
+    "s": 52.069,
+    "e": 52.449,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "satu",
+    "s": 52.449,
+    "e": 52.752,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "roh",
+    "s": 52.752,
+    "e": 52.98,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "penghuni",
+    "s": 52.98,
+    "e": 53.587,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "hutan.",
+    "s": 53.587,
+    "e": 54.156,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Tetapi",
+    "s": 54.156,
+    "e": 54.612,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "ia",
+    "s": 54.612,
+    "e": 54.763,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "salah.",
+    "s": 54.763,
+    "e": 55.332,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Anak",
+    "s": 55.332,
+    "e": 55.636,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "itu",
+    "s": 55.636,
+    "e": 55.864,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "adalah",
+    "s": 55.864,
+    "e": 56.319,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "manusia.",
+    "s": 56.319,
+    "e": 57.04,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Hati-hati!",
+    "s": 57.37,
+    "e": 58.16,
+    "spk": "gin_yukata",
+    "sc": "sc03"
+  },
+  {
+    "w": "Untuk",
+    "s": 58.64,
+    "e": 59.06,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "pertama",
+    "s": 59.06,
+    "e": 59.647,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "kalinya,",
+    "s": 59.647,
+    "e": 60.445,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Gin",
+    "s": 60.445,
+    "e": 60.697,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "menyentuh",
+    "s": 60.697,
+    "e": 61.452,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "manusia.",
+    "s": 61.452,
+    "e": 62.25,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Seketika,",
+    "s": 62.25,
+    "e": 63.132,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "tubuhnya",
+    "s": 63.132,
+    "e": 63.803,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "mulai",
+    "s": 63.803,
+    "e": 64.223,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "memancarkan",
+    "s": 64.223,
+    "e": 65.146,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "cahaya.",
+    "s": 65.146,
+    "e": 65.86,
+    "spk": "narator",
+    "sc": "sc03"
+  },
+  {
+    "w": "Gin...?",
+    "s": 66.29,
+    "e": 67.19,
+    "spk": "hotaru_remaja",
+    "sc": "sc03"
+  },
+  {
+    "w": "Hotaru",
+    "s": 67.82,
+    "e": 68.273,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "terdiam.",
+    "s": 68.273,
+    "e": 68.989,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Ia",
+    "s": 68.989,
+    "e": 69.14,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "tahu",
+    "s": 69.14,
+    "e": 69.442,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "apa",
+    "s": 69.442,
+    "e": 69.668,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "yang",
+    "s": 69.668,
+    "e": 69.97,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "sedang",
+    "s": 69.97,
+    "e": 70.422,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "terjadi.",
+    "s": 70.422,
+    "e": 71.139,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Sihir",
+    "s": 71.139,
+    "e": 71.516,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "yang",
+    "s": 71.516,
+    "e": 71.818,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "selama",
+    "s": 71.818,
+    "e": 72.27,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "ini",
+    "s": 72.27,
+    "e": 72.497,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "mempertahankan",
+    "s": 72.497,
+    "e": 73.553,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "kehidupan",
+    "s": 73.553,
+    "e": 74.232,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Gin",
+    "s": 74.232,
+    "e": 74.458,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "mulai",
+    "s": 74.458,
+    "e": 74.835,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "menghilang.",
+    "s": 74.835,
+    "e": 75.778,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Tubuh",
+    "s": 75.778,
+    "e": 76.155,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Gin",
+    "s": 76.155,
+    "e": 76.381,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "perlahan",
+    "s": 76.381,
+    "e": 76.985,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "berubah",
+    "s": 76.985,
+    "e": 77.513,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "menjadi",
+    "s": 77.513,
+    "e": 78.041,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "butiran",
+    "s": 78.041,
+    "e": 78.569,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "cahaya.",
+    "s": 78.569,
+    "e": 79.21,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Tidak...",
+    "s": 79.64,
+    "e": 80.387,
+    "spk": "hotaru_remaja",
+    "sc": "sc04"
+  },
+  {
+    "w": "Gin,",
+    "s": 80.387,
+    "e": 80.935,
+    "spk": "hotaru_remaja",
+    "sc": "sc04"
+  },
+  {
+    "w": "jangan",
+    "s": 80.935,
+    "e": 81.533,
+    "spk": "hotaru_remaja",
+    "sc": "sc04"
+  },
+  {
+    "w": "pergi.",
+    "s": 81.533,
+    "e": 82.28,
+    "spk": "hotaru_remaja",
+    "sc": "sc04"
+  },
+  {
+    "w": "Hotaru,",
+    "s": 82.66,
+    "e": 83.281,
+    "spk": "gin_yukata",
+    "sc": "sc04"
+  },
+  {
+    "w": "dengarkan",
+    "s": 83.281,
+    "e": 83.938,
+    "spk": "gin_yukata",
+    "sc": "sc04"
+  },
+  {
+    "w": "aku.",
+    "s": 83.938,
+    "e": 84.34,
+    "spk": "gin_yukata",
+    "sc": "sc04"
+  },
+  {
+    "w": "Tak",
+    "s": 84.87,
+    "e": 85.082,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "ada",
+    "s": 85.082,
+    "e": 85.293,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "yang",
+    "s": 85.293,
+    "e": 85.576,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "bisa",
+    "s": 85.576,
+    "e": 85.858,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "menghentikannya.",
+    "s": 85.858,
+    "e": 87.093,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Tak",
+    "s": 87.093,
+    "e": 87.304,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "ada",
+    "s": 87.304,
+    "e": 87.516,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "cara",
+    "s": 87.516,
+    "e": 87.798,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "untuk",
+    "s": 87.798,
+    "e": 88.151,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "menyelamatkannya.",
+    "s": 88.151,
+    "e": 89.456,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Dan",
+    "s": 89.456,
+    "e": 89.668,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "waktu",
+    "s": 89.668,
+    "e": 90.021,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "yang",
+    "s": 90.021,
+    "e": 90.303,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "mereka",
+    "s": 90.303,
+    "e": 90.726,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "miliki",
+    "s": 90.726,
+    "e": 91.15,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "hanya",
+    "s": 91.15,
+    "e": 91.502,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "tinggal",
+    "s": 91.502,
+    "e": 91.996,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "beberapa",
+    "s": 91.996,
+    "e": 92.561,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "detik.",
+    "s": 92.561,
+    "e": 93.09,
+    "spk": "narator",
+    "sc": "sc04"
+  },
+  {
+    "w": "Namun,",
+    "s": 93.82,
+    "e": 94.406,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "di",
+    "s": 94.406,
+    "e": 94.562,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "tengah",
+    "s": 94.562,
+    "e": 95.031,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "semua",
+    "s": 95.031,
+    "e": 95.422,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "itu,",
+    "s": 95.422,
+    "e": 95.852,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Gin",
+    "s": 95.852,
+    "e": 96.086,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "justru",
+    "s": 96.086,
+    "e": 96.555,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "tersenyum.",
+    "s": 96.555,
+    "e": 97.454,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Ia",
+    "s": 97.454,
+    "e": 97.61,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "membuka",
+    "s": 97.61,
+    "e": 98.157,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "kedua",
+    "s": 98.157,
+    "e": 98.548,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "tangannya",
+    "s": 98.548,
+    "e": 99.251,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "untuk",
+    "s": 99.251,
+    "e": 99.642,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Hotaru.",
+    "s": 99.642,
+    "e": 100.306,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Kini,",
+    "s": 100.306,
+    "e": 100.814,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "tak",
+    "s": 100.814,
+    "e": 101.048,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "ada",
+    "s": 101.048,
+    "e": 101.283,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "lagi",
+    "s": 101.283,
+    "e": 101.595,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "alasan",
+    "s": 101.595,
+    "e": 102.064,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "untuk",
+    "s": 102.064,
+    "e": 102.455,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "menjaga",
+    "s": 102.455,
+    "e": 103.002,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "jarak.",
+    "s": 103.002,
+    "e": 103.588,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Tak",
+    "s": 103.588,
+    "e": 103.822,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "ada",
+    "s": 103.822,
+    "e": 104.057,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "lagi",
+    "s": 104.057,
+    "e": 104.369,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "larangan",
+    "s": 104.369,
+    "e": 104.994,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "untuk",
+    "s": 104.994,
+    "e": 105.385,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "bersentuhan.",
+    "s": 105.385,
+    "e": 106.44,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Kemarilah,",
+    "s": 106.92,
+    "e": 107.713,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "Hotaru.",
+    "s": 107.713,
+    "e": 108.3,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "Gin!",
+    "s": 108.63,
+    "e": 109.88,
+    "spk": "hotaru_remaja",
+    "sc": "sc05"
+  },
+  {
+    "w": "Hotaru",
+    "s": 110.31,
+    "e": 110.734,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "berlari",
+    "s": 110.734,
+    "e": 111.228,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "dan",
+    "s": 111.228,
+    "e": 111.44,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "memeluknya",
+    "s": 111.44,
+    "e": 112.147,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "sekuat",
+    "s": 112.147,
+    "e": 112.571,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "tenaga.",
+    "s": 112.571,
+    "e": 113.171,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Pelukan",
+    "s": 113.171,
+    "e": 113.666,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "yang",
+    "s": 113.666,
+    "e": 113.948,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "selama",
+    "s": 113.948,
+    "e": 114.372,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "bertahun-tahun",
+    "s": 114.372,
+    "e": 115.29,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "hanya",
+    "s": 115.29,
+    "e": 115.644,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "bisa",
+    "s": 115.644,
+    "e": 115.926,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "ia",
+    "s": 115.926,
+    "e": 116.068,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "bayangkan.",
+    "s": 116.068,
+    "e": 116.88,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Akhirnya...",
+    "s": 117.31,
+    "e": 118.284,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "aku",
+    "s": 118.284,
+    "e": 118.562,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "bisa",
+    "s": 118.562,
+    "e": 118.933,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "memelukmu.",
+    "s": 118.933,
+    "e": 120,
+    "spk": "gin_yukata",
+    "sc": "sc05"
+  },
+  {
+    "w": "Untuk",
+    "s": 120.53,
+    "e": 120.892,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "pertama",
+    "s": 120.892,
+    "e": 121.4,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "kalinya,",
+    "s": 121.4,
+    "e": 122.088,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "mereka",
+    "s": 122.088,
+    "e": 122.523,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "merasakan",
+    "s": 122.523,
+    "e": 123.175,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "kehangatan",
+    "s": 123.175,
+    "e": 123.899,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "satu",
+    "s": 123.899,
+    "e": 124.189,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "sama",
+    "s": 124.189,
+    "e": 124.479,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "lain.",
+    "s": 124.479,
+    "e": 124.95,
+    "spk": "narator",
+    "sc": "sc05"
+  },
+  {
+    "w": "Namun,",
+    "s": 125.73,
+    "e": 126.275,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "pelukan",
+    "s": 126.275,
+    "e": 126.783,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "itu",
+    "s": 126.783,
+    "e": 127.001,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "tak",
+    "s": 127.001,
+    "e": 127.219,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "berlangsung",
+    "s": 127.219,
+    "e": 128.018,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "lama.",
+    "s": 128.018,
+    "e": 128.49,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Tubuh",
+    "s": 128.49,
+    "e": 128.853,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Gin",
+    "s": 128.853,
+    "e": 129.071,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "perlahan",
+    "s": 129.071,
+    "e": 129.652,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "menghilang",
+    "s": 129.652,
+    "e": 130.378,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "menjadi",
+    "s": 130.378,
+    "e": 130.886,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "cahaya,",
+    "s": 130.886,
+    "e": 131.504,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "meninggalkan",
+    "s": 131.504,
+    "e": 132.375,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Hotaru",
+    "s": 132.375,
+    "e": 132.811,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "sendirian",
+    "s": 132.811,
+    "e": 133.464,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "di",
+    "s": 133.464,
+    "e": 133.61,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "tengah",
+    "s": 133.61,
+    "e": 134.045,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "hutan.",
+    "s": 134.045,
+    "e": 134.59,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Gin...",
+    "s": 135.12,
+    "e": 135.748,
+    "spk": "hotaru_remaja",
+    "sc": "sc06"
+  },
+  {
+    "w": "terima",
+    "s": 135.748,
+    "e": 136.433,
+    "spk": "hotaru_remaja",
+    "sc": "sc06"
+  },
+  {
+    "w": "kasih.",
+    "s": 136.433,
+    "e": 137.29,
+    "spk": "hotaru_remaja",
+    "sc": "sc06"
+  },
+  {
+    "w": "Tak",
+    "s": 137.87,
+    "e": 138.096,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "ada",
+    "s": 138.096,
+    "e": 138.322,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "lagi",
+    "s": 138.322,
+    "e": 138.624,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "tangan",
+    "s": 138.624,
+    "e": 139.076,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "yang",
+    "s": 139.076,
+    "e": 139.377,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "bisa",
+    "s": 139.377,
+    "e": 139.679,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "ia",
+    "s": 139.679,
+    "e": 139.83,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "genggam.",
+    "s": 139.83,
+    "e": 140.546,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Tak",
+    "s": 140.546,
+    "e": 140.772,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "ada",
+    "s": 140.772,
+    "e": 140.998,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "lagi",
+    "s": 140.998,
+    "e": 141.299,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "musim",
+    "s": 141.299,
+    "e": 141.676,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "panas",
+    "s": 141.676,
+    "e": 142.053,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "yang",
+    "s": 142.053,
+    "e": 142.354,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "bisa",
+    "s": 142.354,
+    "e": 142.656,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "mereka",
+    "s": 142.656,
+    "e": 143.108,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "habiskan",
+    "s": 143.108,
+    "e": 143.711,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "bersama.",
+    "s": 143.711,
+    "e": 144.427,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Dan",
+    "s": 144.427,
+    "e": 144.653,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "tak",
+    "s": 144.653,
+    "e": 144.879,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "ada",
+    "s": 144.879,
+    "e": 145.105,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "lagi",
+    "s": 145.105,
+    "e": 145.407,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "janji",
+    "s": 145.407,
+    "e": 145.784,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "untuk",
+    "s": 145.784,
+    "e": 146.16,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "bertemu",
+    "s": 146.16,
+    "e": 146.688,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "tahun",
+    "s": 146.688,
+    "e": 147.065,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "depan.",
+    "s": 147.065,
+    "e": 147.63,
+    "spk": "narator",
+    "sc": "sc06"
+  },
+  {
+    "w": "Terkadang,",
+    "s": 148.41,
+    "e": 149.275,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "cinta",
+    "s": 149.275,
+    "e": 149.652,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "tidak",
+    "s": 149.652,
+    "e": 150.028,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "harus",
+    "s": 150.028,
+    "e": 150.404,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "berakhir",
+    "s": 150.404,
+    "e": 151.006,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "dengan",
+    "s": 151.006,
+    "e": 151.457,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "memiliki.",
+    "s": 151.457,
+    "e": 152.248,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "Gin",
+    "s": 152.248,
+    "e": 152.473,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "dan",
+    "s": 152.473,
+    "e": 152.699,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "Hotaru",
+    "s": 152.699,
+    "e": 153.15,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "menghabiskan",
+    "s": 153.15,
+    "e": 154.053,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "bertahun-tahun",
+    "s": 154.053,
+    "e": 155.032,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "untuk",
+    "s": 155.032,
+    "e": 155.408,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "menghindari",
+    "s": 155.408,
+    "e": 156.236,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "sebuah",
+    "s": 156.236,
+    "e": 156.687,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "sentuhan.",
+    "s": 156.687,
+    "e": 157.477,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "Dan",
+    "s": 157.477,
+    "e": 157.703,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "pada",
+    "s": 157.703,
+    "e": 158.004,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "akhirnya,",
+    "s": 158.004,
+    "e": 158.794,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "satu-satunya",
+    "s": 158.794,
+    "e": 159.622,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "pelukan",
+    "s": 159.622,
+    "e": 160.148,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "mereka",
+    "s": 160.148,
+    "e": 160.6,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "justru",
+    "s": 160.6,
+    "e": 161.051,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "menjadi",
+    "s": 161.051,
+    "e": 161.578,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "sebuah",
+    "s": 161.578,
+    "e": 162.029,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "perpisahan.",
+    "s": 162.029,
+    "e": 162.97,
+    "spk": "narator",
+    "sc": "sc07"
+  },
+  {
+    "w": "Selamat",
+    "s": 163.6,
+    "e": 164.071,
+    "spk": "hotaru_remaja",
+    "sc": "sc07"
+  },
+  {
+    "w": "tinggal,",
+    "s": 164.071,
+    "e": 164.709,
+    "spk": "hotaru_remaja",
+    "sc": "sc07"
+  },
+  {
+    "w": "Gin.",
+    "s": 164.709,
+    "e": 165.079,
+    "spk": "hotaru_remaja",
+    "sc": "sc07"
+  }
+]

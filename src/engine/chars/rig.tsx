@@ -21,7 +21,7 @@ export type ActName = 'idle' | 'walk' | 'talk' | 'push' | 'point' | 'cross' | 'f
   // ---- VIDEO5 acting ----
   | 'armsUp' | 'fistShake' | 'hips' | 'recoil' | 'cower' | 'shield' | 'lookUpBig' | 'laugh' | 'kneeSlap' | 'bellyLaugh' | 'wheeze' | 'pointLaugh' | 'facepalm' | 'jawDrop'
   | 'flat' | 'crouch' | 'holdOut' | 'hammer' | 'aim' | 'snatch' | 'yell' | 'nod' | 'headShake' | 'scratch' | 'ringRope' | 'march' | 'clap' | 'carryKeg' | 'gripRope'
-  | 'tremble' | 'lookUp' | 'bow' | 'pointUp' | 'handOut' | 'chinUp' | 'holdUp' | 'reach' | 'kneel' | 'kneelHammer' | 'spread' | 'holdCross' | 'raiseCross' | 'earsClamp' | 'tumble' | 'drawPlan' | 'getUp' | 'cheek' | 'reachOut' | 'getUp2';
+  | 'tremble' | 'lookUp' | 'bow' | 'pointUp' | 'handOut' | 'chinUp' | 'holdUp' | 'reach' | 'kneel' | 'kneelHammer' | 'spread' | 'holdCross' | 'raiseCross' | 'earsClamp' | 'tumble' | 'stumble' | 'drawPlan' | 'getUp' | 'cheek' | 'reachOut' | 'getUp2';
 /** listener micro-reactions (absolute frame, kind) */
 export type Beat = 'wince' | 'blink' | 'lean' | 'nod' | 'gasp' | 'pop' | 'flinch' | 'shake' | 'squint' | 'ticks';
 /** explicit emotion layers (absolute frames). Expressions already carry their own (fury -> flood+steam, cryLaugh -> tears ...). */
@@ -385,6 +385,15 @@ const ACTS: Record<ActName, (c: Ctx) => Pose> = {
     p.aL = [2.5 + 0.45 * Math.sin(f * 0.9) - 0.6 * u, 0.5 + 0.35 * Math.sin(f * 0.7 + 1), 0]; p.aR = [2.1 + 0.5 * Math.sin(f * 0.8 + 2) - 0.5 * u, 0.7 + 0.3 * Math.sin(f * 0.6), 0]; p.hL = p.hR = 'open';
     p.lL = [0.45 + 0.35 * Math.sin(f * 0.85), -0.75 - 0.2 * Math.sin(f * 0.6), 0, 0]; p.lR = [0.15 + 0.3 * Math.sin(f * 0.85 + 2.2), -0.95, 0, 0];
     p.hd = -0.22 * u + 0.06 * Math.sin(f * 0.9); p.hat = 0.3 * u; p.hatX = -0.25 * u; p.hatR = 2 * u;
+    return p;
+  },
+  /** stumble: pitching forward ~35 deg mid-fall (before hitting the ground), front arm reaching forward-upward to be caught */
+  stumble: (c) => {
+    const p = idle(c), u = sm(cl(c.lf / 10));
+    p.rz = -0.60 * u; p.oy = 0.03 * u; p.lean = 0.10 * u;
+    p.aR = [2.25 * u, 0.15 * u, 0]; p.aL = [1.85 * u, 0.35 * u, 0]; p.hL = p.hR = 'open';
+    p.lL = [-0.55 * u, 0.75 * u, 0, 0]; p.lR = [0.58 * u, -0.65 * u, 0, 0];
+    p.hd = -0.12 * u;
     return p;
   },
   /** spread: lying spread-eagle (use with lie: 1) - arms flung up and out, legs apart, small twitch */
