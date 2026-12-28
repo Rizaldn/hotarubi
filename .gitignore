@@ -5,6 +5,7 @@ node_modules/
 # Render outputs & temporary raw frames
 out/
 build/castsheet/raw/
+build/storyboard/*_raw/
 *.mp4
 *.mov
 *.webm

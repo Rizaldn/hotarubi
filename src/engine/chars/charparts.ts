@@ -33,11 +33,12 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   // VIDEO5 glassdrop (1660s court)
   | 'rupert' | 'king' | 'duke' | 'captain' | 'courtierA' | 'courtierB' | 'courtierC' | 'courtierD' | 'jester' | 'ambassador' | 'footman'
   // Hotarubi no Mori e cast
-  | 'gin' | 'hotaru' | 'hotaru_remaja' | 'anak_kecil';
+  | 'gin' | 'gin_yukata' | 'hotaru' | 'hotaru_remaja' | 'hotaru_seragam' | 'anak_kecil'
+  | 'roh_hijau' | 'roh_biru' | 'roh_ungu' | 'roh_kios';
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'curls' | 'bigwig' | 'powder' | 'wispy' | 'ringlets' | 'spiky' | 'jaggedBob';
 export type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'flatcap' | 'saturno' | 'tricorn' | 'bonnet' | 'kerchief' | 'cavalier' | 'crown' | 'morion' | 'jester' | 'furhat' | 'turban' | 'foxmask';
-type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid' | 'apron' | 'cassock' | 'robe' | 'gown' | 'waistcoat' | 'buffcoat' | 'royal' | 'frock' | 'armor' | 'motley' | 'kaftan' | 'livery' | 'openshirt' | 'yukata' | 'tshirt';
+type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid' | 'apron' | 'cassock' | 'robe' | 'gown' | 'waistcoat' | 'buffcoat' | 'royal' | 'frock' | 'armor' | 'motley' | 'kaftan' | 'livery' | 'openshirt' | 'yukata' | 'tshirt' | 'sailor';
 export type Look = {
   skin: string; hair: string; hairStyle: HairStyle; hat?: HatKind; hatCol?: string; hatBand?: string; hairpin?: string;
   outfit: Outfit; main: string; second: string; accent: string; pants?: string; apron?: boolean; dots?: string; lace?: boolean;
@@ -96,9 +97,16 @@ export const LOOKS: Record<Who, Look> = {
   courtierD: {skin: '#fbeadb', hair: '#e0b060', hairStyle: 'ringlets', outfit: 'gown', main: '#8a4aa0', second: '#f8f4ea', accent: '#e8c060', lace: true, hem: 0.29, scale: 0.96, shoe: '#5a2a4a'},
   // ---- Hotarubi no Mori e ----
   gin: {skin: '#f8ece2', hair: '#dfe3ec', hairStyle: 'spiky', hat: 'foxmask', hatCol: '#fbfaf6', hatBand: '#c63838', outfit: 'openshirt', main: '#f2f0ec', second: '#b83a34', accent: '#e6d07c', pants: '#24283c', scale: 1.0, shoe: '#2a242c'},
+  gin_yukata: {skin: '#f8ece2', hair: '#dfe3ec', hairStyle: 'spiky', hat: 'foxmask', hatCol: '#fbfaf6', hatBand: '#c63838', outfit: 'yukata', main: '#86807c', second: '#585350', accent: '#2c2a30', hem: 0.28, scale: 1.0, shoe: '#4a382c'},
   hotaru: {skin: '#fae8da', hair: '#785e4c', hairStyle: 'jaggedBob', outfit: 'dress', main: '#a8e2d8', second: '#f6f2ea', accent: '#5ca89c', scale: 0.68, headK: 1.1, shoe: '#6a4432'},
   hotaru_remaja: {skin: '#fae8da', hair: '#785e4c', hairStyle: 'jaggedBob', hairpin: '#c64844', outfit: 'yukata', main: '#da96aa', second: '#f8eff2', accent: '#8e323c', dots: '#f8eff2', hem: 0.28, scale: 0.90, shoe: '#6a382c'},
+  hotaru_seragam: {skin: '#fae8da', hair: '#785e4c', hairStyle: 'jaggedBob', hairpin: '#c64844', outfit: 'sailor', main: '#faf8f4', second: '#364974', accent: '#922b38', pants: '#32426c', scale: 0.90, shoe: '#3a2c28'},
   anak_kecil: {skin: '#f6e2d0', hair: '#4a2c1c', hairStyle: 'kid', outfit: 'tshirt', main: '#b8c28e', second: '#3a3e48', accent: '#8a9464', scale: 0.64, headK: 1.12, shoe: '#4a382e'},
+  // Festival spirit extras (from refs/festival)
+  roh_hijau: {skin: '#f4ece4', hair: '#b8b6bc', hairStyle: 'wave', hat: 'foxmask', hatCol: '#f8f5ee', hatBand: '#b83834', outfit: 'yukata', main: '#b4c69e', second: '#e8ecd8', accent: '#5a4232', hem: 0.28, scale: 0.96, shoe: '#4a382c'},
+  roh_biru: {skin: '#f4e8dc', hair: '#4a443c', hairStyle: 'slick', outfit: 'yukata', main: '#3c6e78', second: '#82aab0', accent: '#d4b24c', hem: 0.28, scale: 0.98, shoe: '#3c3028'},
+  roh_ungu: {skin: '#f6eae2', hair: '#7a563c', hairStyle: 'bun', outfit: 'yukata', main: '#b68ca8', second: '#eadce6', accent: '#363042', hem: 0.28, scale: 0.92, shoe: '#4a3832'},
+  roh_kios: {skin: '#f0decb', hair: '#2e2624', hairStyle: 'part', hat: 'kerchief', hatCol: '#4a6e7e', hatBand: '#2a3e48', outfit: 'yukata', main: '#8a4a44', second: '#c4968c', accent: '#2a2830', hem: 0.22, scale: 1.0, shoe: '#3a2c24'},
 
 };
 
@@ -150,10 +158,16 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   ambassador: {w: 1.05, h: 0.98, jaw: 0.14, sq: 2.4, sk: -0.02, lean: 0.0, tilt: 0.0},     // square, dignified
   footman:    {w: 0.97, h: 1.02, jaw: -0.04, sq: 2.2, sk: 0.0, lean: 0.0, tilt: 0.0},      // narrow, upright
   // Hotarubi no Mori e
-  gin:          {w: 0.98, h: 1.01, jaw: -0.05, sq: 2.2, sk: 0.02, lean: -0.01, tilt: 0.14},
-  hotaru:       {w: 1.02, h: 0.97, jaw: 0.03, sq: 2.0, sk: -0.02, lean: 0.01, tilt: 0.0},
-  hotaru_remaja:{w: 0.99, h: 0.99, jaw: -0.05, sq: 2.05, sk: -0.02, lean: 0.012, tilt: 0.0},
-  anak_kecil:   {w: 1.03, h: 0.96, jaw: 0.05, sq: 2.05, sk: 0.03, lean: 0.0, tilt: 0.0},
+  gin:            {w: 0.98, h: 1.01, jaw: -0.05, sq: 2.2, sk: 0.02, lean: -0.01, tilt: 0.14},
+  gin_yukata:     {w: 0.98, h: 1.01, jaw: -0.05, sq: 2.2, sk: 0.02, lean: -0.01, tilt: 0.14},
+  hotaru:         {w: 1.02, h: 0.97, jaw: 0.03, sq: 2.0, sk: -0.02, lean: 0.01, tilt: 0.0},
+  hotaru_remaja:  {w: 0.99, h: 0.99, jaw: -0.05, sq: 2.05, sk: -0.02, lean: 0.012, tilt: 0.0},
+  hotaru_seragam: {w: 0.99, h: 0.99, jaw: -0.05, sq: 2.05, sk: -0.02, lean: 0.012, tilt: 0.0},
+  anak_kecil:     {w: 1.03, h: 0.96, jaw: 0.05, sq: 2.05, sk: 0.03, lean: 0.0, tilt: 0.0},
+  roh_hijau:      {w: 0.98, h: 1.01, jaw: -0.06, sq: 2.05, sk: -0.02, lean: 0.01, tilt: -0.14},
+  roh_biru:       {w: 1.01, h: 0.99, jaw: 0.04, sq: 2.2, sk: 0.02, lean: -0.01, tilt: 0.0},
+  roh_ungu:       {w: 1.04, h: 0.96, jaw: 0.12, sq: 2.05, sk: -0.02, lean: 0.015, tilt: 0.0},
+  roh_kios:       {w: 1.02, h: 0.98, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.0, tilt: 0.06},
 
 };
 type Pt = [number, number];
@@ -1608,6 +1622,32 @@ function costume(g: G, L: Look, view: View, top: number, bot: number, lineP: Lin
       if (!back) {
         const cx = fx;
         g.beginPath(); g.ellipse(cx, top + 0.015, 0.075, 0.032, 0, 0, Math.PI); fillInk(g, shade(L.main, -0.14), 0.0055);
+      }
+      break;
+    }
+    case 'sailor': {
+      // Japanese sailor school uniform (Hotaru remaja): white blouse, navy sailor collar w/ white trim, crimson ribbon bow, pleated navy skirt
+      band(-0.16, bot + 0.1, L.pants ?? L.second);
+      lineP([[-0.5, -0.16], [0.5, -0.16]], 0.007, INK);
+      folds([-0.14, -0.07, 0.0, 0.07, 0.14], -0.15, 'rgba(18,16,32,.36)');
+      if (!back) {
+        const cx = fx;
+        // navy sailor V-collar flaps
+        pathFill(g, [[cx - 0.16, top], [cx - 0.06, top], [cx, top + 0.16], [cx - 0.13, top + 0.11]], L.second, 0.006);
+        if (!side) pathFill(g, [[cx + 0.16, top], [cx + 0.06, top], [cx, top + 0.16], [cx + 0.13, top + 0.11]], L.second, 0.006);
+        // white sailor stripe
+        lineP([[cx - 0.14, top + 0.02], [cx - 0.10, top + 0.095], [cx, top + 0.14]], 0.005, '#ffffff');
+        if (!side) lineP([[cx + 0.14, top + 0.02], [cx + 0.10, top + 0.095], [cx, top + 0.14]], 0.005, '#ffffff');
+        // crimson sailor ribbon bow & tails
+        pathFill(g, [[cx - 0.012, top + 0.145], [cx - 0.065, top + 0.125], [cx - 0.055, top + 0.18]], L.accent, 0.005);
+        pathFill(g, [[cx + 0.012, top + 0.145], [cx + 0.065, top + 0.125], [cx + 0.055, top + 0.18]], L.accent, 0.005);
+        pathFill(g, [[cx - 0.012, top + 0.155], [cx - 0.04, top + 0.25], [cx - 0.012, top + 0.24]], L.accent, 0.005);
+        pathFill(g, [[cx + 0.012, top + 0.155], [cx + 0.04, top + 0.25], [cx + 0.012, top + 0.24]], L.accent, 0.005);
+        g.beginPath(); g.arc(cx, top + 0.152, 0.016, 0, 7); fillInk(g, L.accent, 0.005);
+      } else {
+        // square sailor back collar with white border
+        g.beginPath(); g.rect(-0.15, top, 0.30, 0.18); fillInk(g, L.second, 0.006);
+        lineP([[-0.13, top + 0.155], [0.13, top + 0.155]], 0.006, '#ffffff');
       }
       break;
     }
